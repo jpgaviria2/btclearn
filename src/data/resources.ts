@@ -78,6 +78,7 @@ export const resourcesData = {
 
     { id: 53, title: "Bitcoin Videos", description: "Educational Bitcoin video collection.", category: "Education", url: "https://www.lopp.net/", icon: BookOpen },
     { id: 54, title: "Bitcoin Privacy Guide", description: "Privacy best practices.", category: "Security", url: "https://bitcoiner.guide/privacy/", icon: Shield },
+    { id: 63, title: "Orange Abacus", description: "Bitcoin-only calculators and trackers.", category: "Tools", url: "https://www.orangeabacus.com/", icon: Globe },
 
   ],
 
